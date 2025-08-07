@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About - Daily Quote Book</title>
+  <link href="CSS/external_styles.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<!-- Navigation Bar -->
+  <nav align="center">
+    <a href="index.html">Home</a> |
+    <a href="motivation.html">Motivation</a> |
+    <a href="friendship.html">Friendship</a> |
+    <a href="life.html">Life</a> |
+    <a href="about.html">About Us</a>
+  </nav>
+  <!--Image -->
+  <div align="center">
+    <img src="images/about.png" alt="Notebook  image here" width="550" height="380">
+  </div>
+
+  <!-- About Content -->
+  <section>
+      <h2 align="center" >📘 About - Daily Quote Book</h2>
+      <p align="center">
+      Welcome to <strong>Daily Quote Book</strong> — a simple, elegant space to discover beautiful and inspiring quotes.<br><br>
+      ✨ This website is built entirely using <strong>HTML and CSS</strong>, with love and creativity — no JavaScript!<br><br>
+      👩‍💻 <strong>Author:</strong> Vaishnavi Rajendra Adat<br><br>
+      🙏 <strong>Thank you</strong> for visiting and spending time with words that inspire.
+    </p>
+  </section>
+
+  <hr>
+  <section>
+  <h3 align="center">💬 Submit Your Favorite Quote</h3>
+  <form action="submit_quote.php" method="post" style="width: 80%; margin: auto;">
+    <label for="name">Your Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="quote">Your Quote:</label><br>
+    <textarea id="quote" name="quote" rows="4" cols="50" required></textarea><br><br>
+
+    <label for="author">Author:</label><br>
+    <input type="text" id="author" name="author"><br><br>
+
+    <input type="submit" value="Submit Quote">
+  </form>
+</section>
+<hr>
+
+  <!-- Footer -->
+  <footer align="center">
+    <p>© 2025 Daily Quote Book | Created with ❤️ using HTML</p>
+  </footer>
+
+</body>
+</html>
